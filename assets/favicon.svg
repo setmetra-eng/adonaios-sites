@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ADOnAIOS">
-  <rect width="32" height="32" rx="7" fill="#0c0d0b"/>
-  <rect x="6" y="11" width="4.2" height="13" rx="0.6" fill="#c9a56a"/>
-  <rect x="13.9" y="7" width="4.2" height="17" rx="0.6" fill="#f3f0e8"/>
-  <rect x="21.8" y="13" width="4.2" height="11" rx="0.6" fill="#c9a56a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="AdonaiOS">
+  <rect width="32" height="32" rx="7" fill="#05070B"/>
+  <rect x="6" y="11" width="4.2" height="13" rx="0.6" fill="#D4AF37"/>
+  <rect x="13.9" y="7" width="4.2" height="17" rx="0.6" fill="#EFE6CF"/>
+  <rect x="21.8" y="13" width="4.2" height="11" rx="0.6" fill="#D4AF37"/>
 </svg>

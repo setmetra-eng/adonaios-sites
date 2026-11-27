@@ -1,4 +1,4 @@
-/* Cross-site navigation for the ADOnAIOS triad.
+/* Cross-site navigation for the AdonaiOS triad.
    On Netlify preview (and local files), links stay on this site as paths.
    Once the custom domains are attached and a visitor is on one of them,
    links go to the matching apex domain. */

@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ADOnAIOS</title>
-    <meta name="description" content="ADOnAIOS is the home for the work we make, and the work we do with others." />
+    <title>AdonaiOS — One Kernel · Three Nodes · Six Systems · One Governed Event Spine</title>
+    <meta name="description" content="AdonaiOS v3.0 is a sovereign operating environment: one kernel, three nodes, six systems, and one governed event spine. Deterministic state, validated schemas, and CHRONICLE audit logs are the source of truth." />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/styles.css" />
   </head>
   <body>
@@ -17,64 +17,176 @@
       <div class="wrap header-inner">
         <a class="wordmark" href="/" data-nav="com">
           <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
-          ADOnAIOS
+          <span class="word">AdonaiOS</span>
+          <span class="sys">v3.0</span>
         </a>
-        <nav class="site-nav" aria-label="ADOnAIOS sites">
-          <a href="/" data-nav="com" aria-current="page">Com</a>
+        <nav class="site-nav" aria-label="AdonaiOS sites">
+          <a href="/" data-nav="com" aria-current="page">Hub</a>
           <a href="/studio/" data-nav="studio">Studio</a>
           <a href="/services/" data-nav="services">Services</a>
         </nav>
       </div>
     </header>
+    <div class="statusbar" aria-label="System identity">
+      <span>Kernel · <b>AdonaiOS Sovereign Kernel</b></span>
+      <span>Version · <b class="ok">3.0.0</b></span>
+      <span>Released · <b>2026-11-26</b></span>
+    </div>
     <main id="main">
       <section class="hero wrap">
-        <!-- PLACEHOLDER: Replace this starter copy with the official description of ADOnAIOS. -->
-        <p class="eyebrow">The home of the triad</p>
-        <h1>One name.<br />Three doors.</h1>
-        <p class="lede">ADOnAIOS is the home for the work we make, and the work we do with others. This is a starting page — the official copy will live here.</p>
+        <p class="eyebrow">AdonaiOS v3.0 · Sovereign Operating Environment</p>
+        <h1 class="stack">
+          <span>One Kernel</span>
+          <span>Three Nodes</span>
+          <span>Six Systems</span>
+          <span class="spine">One Governed Event Spine</span>
+        </h1>
+        <p class="lede">AdonaiOS v3.0 is a sovereign operating environment. Deterministic state, validated schemas, and CHRONICLE audit logs are the source of truth. AI models propose, synthesize, and orchestrate through governed capabilities; AI output never mutates shared state directly.</p>
+      </section>
+
+      <section class="wrap section" aria-labelledby="nodes-heading">
+        <div class="section-head">
+          <h2 id="nodes-heading">Three nodes</h2>
+          <span class="section-index">01 — Triad</span>
+        </div>
+        <div class="cards triad">
+          <article class="card">
+            <span class="tag">PORTAL</span>
+            <h3>Identity and gateway</h3>
+            <p class="meta">#portal · Alt+1</p>
+            <p>PORTAL holds identity, gateway, routing, session context, and topology health.</p>
+          </article>
+          <article class="card">
+            <span class="tag">CONSOLE</span>
+            <h3>Command and workbench</h3>
+            <p class="meta">#console · Alt+2 · default route</p>
+            <p>CONSOLE is the command kernel, agent orchestration, artifact workbench, and workflow execution. The environment boots here.</p>
+          </article>
+          <article class="card violet">
+            <span class="tag">NEXUS</span>
+            <h3>Governance and provenance</h3>
+            <p class="meta">#nexus · Alt+3</p>
+            <p>NEXUS holds data governance, the schema registry, mutation staging, the sync queue, and provenance. Its modes are LIVE, SIMULATED, and OFFLINE.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap section" aria-labelledby="systems-heading">
+        <div class="section-head">
+          <h2 id="systems-heading">Six systems</h2>
+          <span class="section-index">02 — Systems</span>
+        </div>
+        <div class="systems">
+          <article class="card">
+            <span class="tag">SENTINEL</span>
+            <h3>Permission and policy</h3>
+            <p>RBAC permissions, session and input validation, rate limiting, secret redaction, and mutation approval gates. SENTINEL enforces the server boundary.</p>
+          </article>
+          <article class="card">
+            <span class="tag">PULSE</span>
+            <h3>Verified health</h3>
+            <p>Verified connectivity, RTT telemetry, queue depth, retry counters, and runtime diagnostics. Valid states are HEALTHY, DEGRADED, OFFLINE, SIMULATED, UNCONFIGURED, and ERROR.</p>
+          </article>
+          <article class="card">
+            <span class="tag">MEMORY_FABRIC</span>
+            <h3>Context and checkpoints</h3>
+            <p>Indexed project context, a separation of persisted and ephemeral memory, versioned checkpoints, and provenance.</p>
+          </article>
+          <article class="card">
+            <span class="tag">FORGE</span>
+            <h3>Governed artifacts</h3>
+            <p>Governed artifact creation, validation, diffing, preview, approval, export, and rollback, on a lifecycle from DRAFT to ARCHIVE.</p>
+          </article>
+          <article class="card">
+            <span class="tag">RELAY</span>
+            <h3>Integrations in motion</h3>
+            <p>An adapter-based integration registry, rate-limited dispatch, outbound task queues, webhooks, and inter-agent transport.</p>
+          </article>
+          <article class="card">
+            <span class="tag">CHRONICLE</span>
+            <h3>Immutable record</h3>
+            <p>An immutable sanitized audit log, correlation lineage, versioned state checkpoints, and deterministic rollback.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap section" aria-labelledby="law-heading">
+        <div class="section-head">
+          <h2 id="law-heading">Governing law</h2>
+          <span class="section-index">03 — Invariants</span>
+        </div>
+        <ol class="rules">
+          <li>
+            <span class="num">01</span>
+            <div>
+              <h3>Event-only inter-node state</h3>
+              <p>Cross-node mutations travel on the governed event spine, with schema validation, correlation IDs, and idempotency keys. Direct cross-node store writes are forbidden.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <div>
+              <h3>Zero client secret exposure</h3>
+              <p>Keys and webhook signing secrets exist only in the server environment. Secret patterns are redacted before they can reach PULSE, MEMORY_FABRIC, CHRONICLE, or a downloadable export.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <div>
+              <h3>Explicit runtime truthfulness</h3>
+              <p>PULSE never reports HEALTHY, and NEXUS never reports LIVE, without a verified server-side handshake. With no credentials, the environment runs in SIMULATED mode. SIMULATED records are not flushed into LIVE collections without SENTINEL elevation and operator approval.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <div>
+              <h3>Mode is not authorization</h3>
+              <p>Operating modes — ARCHITECT, ORACLE, WARDEN, FORGE, and RELAY — scope tool availability and reasoning behavior. They are not server-side RBAC permissions.</p>
+            </div>
+          </li>
+          <li>
+            <span class="num">05</span>
+            <div>
+              <h3>Destructive and execution gates</h3>
+              <p>Destructive NEXUS writes, CHRONICLE restores, and FORGE transitions into EXECUTE require an explicit SENTINEL approval token.</p>
+            </div>
+          </li>
+        </ol>
       </section>
 
       <section class="wrap section" aria-labelledby="doors-heading">
         <div class="section-head">
-          <h2 id="doors-heading">Enter</h2>
-          <span class="section-index">01 — Sites</span>
+          <h2 id="doors-heading">Two surfaces</h2>
+          <span class="section-index">04 — Sites</span>
         </div>
         <div class="doors">
           <a class="door" href="/studio/" data-nav="studio">
             <span class="door-label">Studio</span>
-            <h2>Creative and production</h2>
-            <!-- PLACEHOLDER: Replace this starter copy with the official Studio description. -->
-            <p>The studio is where ideas take form — design, making, and the craft that carries them.</p>
+            <h2>CONSOLE and FORGE</h2>
+            <p>The building surface of AdonaiOS v3: the command kernel, the artifact workbench, and governed artifact creation, including the contract pack inherited by Google AI Studio Build Mode.</p>
             <span class="door-cta">Visit Studio</span>
           </a>
           <a class="door" href="/services/" data-nav="services">
             <span class="door-label">Services</span>
-            <h2>Work with clients</h2>
-            <!-- PLACEHOLDER: Replace this starter copy with the official Services description. -->
-            <p>Services is how the practice works with clients and collaborators — clearly, and on purpose.</p>
+            <h2>RELAY and Setmetra-1408</h2>
+            <p>The integration surface: an adapter-based registry, rate-limited dispatch, and the Setmetra-1408 Wix Headless backend, under SENTINEL, PULSE, and CHRONICLE.</p>
             <span class="door-cta">Visit Services</span>
           </a>
         </div>
-      </section>
-
-      <section class="wrap contact" id="contact" aria-labelledby="contact-heading">
-        <!-- PLACEHOLDER: Add a real contact method here. Do not invent an email, phone, or address. -->
-        <h2 id="contact-heading">Contact</h2>
-        <p>A contact method will be added here. In the meantime, this space is reserved for how to reach ADOnAIOS.</p>
       </section>
     </main>
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div class="footer-brand">
-          <strong>ADOnAIOS</strong>
-          <span>Com · Studio · Services</span>
+          <strong>AdonaiOS</strong>
+          <span>Hub · Studio · Services</span>
         </div>
         <nav class="footer-nav" aria-label="Footer">
-          <a href="/" data-nav="com" aria-current="page">Com</a>
+          <a href="/" data-nav="com" aria-current="page">Hub</a>
           <a href="/studio/" data-nav="studio">Studio</a>
           <a href="/services/" data-nav="services">Services</a>
         </nav>
-        <p class="footer-note">Contact details will be added here.</p>
+        <p class="footer-note">One Kernel · Three Nodes · Six Systems · One Governed Event Spine</p>
       </div>
     </footer>
     <script src="/assets/nav.js"></script>

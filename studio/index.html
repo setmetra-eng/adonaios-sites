@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Studio — ADOnAIOS</title>
-    <meta name="description" content="ADOnAIOS Studio is the creative and production side of the practice." />
+    <title>Studio — AdonaiOS</title>
+    <meta name="description" content="AdonaiOS Studio is the building surface of AdonaiOS v3: the CONSOLE node and the FORGE system for governed artifact creation, made to be inherited by Google AI Studio Build Mode." />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/styles.css" />
   </head>
   <body>
@@ -17,63 +17,110 @@
       <div class="wrap header-inner">
         <a class="wordmark" href="/" data-nav="com">
           <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
-          ADOnAIOS
+          <span class="word">AdonaiOS</span>
+          <span class="sys">v3.0</span>
         </a>
-        <nav class="site-nav" aria-label="ADOnAIOS sites">
-          <a href="/" data-nav="com">Com</a>
+        <nav class="site-nav" aria-label="AdonaiOS sites">
+          <a href="/" data-nav="com">Hub</a>
           <a href="/studio/" data-nav="studio" aria-current="page">Studio</a>
           <a href="/services/" data-nav="services">Services</a>
         </nav>
       </div>
     </header>
+    <div class="statusbar" aria-label="System identity">
+      <span>Kernel · <b>AdonaiOS Sovereign Kernel</b></span>
+      <span>Version · <b class="ok">3.0.0</b></span>
+      <span>Released · <b>2026-11-26</b></span>
+    </div>
     <main id="main">
       <section class="hero wrap">
-        <!-- PLACEHOLDER: Replace this starter copy with the official Studio description. -->
-        <p class="eyebrow">Studio</p>
-        <h1>Where the work is made.</h1>
-        <p class="lede">ADOnAIOS Studio is the creative and production side of the practice. This page is a starting point for that work — official descriptions and selected pieces will live here.</p>
+        <p class="eyebrow">Studio · CONSOLE + FORGE</p>
+        <h1>The workbench for governed artifacts.</h1>
+        <p class="lede">AdonaiOS Studio is the building and creative surface of AdonaiOS v3. It is the CONSOLE node — command kernel, agent orchestration, artifact workbench, and workflow execution — together with FORGE, the system for governed artifact creation. The v3 contract pack is written to be inherited by every Google AI Studio Build Mode iteration.</p>
       </section>
 
-      <section class="wrap section" aria-labelledby="practice-heading">
+      <section class="wrap section" aria-labelledby="console-heading">
         <div class="section-head">
-          <h2 id="practice-heading">Practice</h2>
-          <span class="section-index">01 — Studio</span>
+          <h2 id="console-heading">CONSOLE</h2>
+          <span class="section-index">01 — Node</span>
         </div>
-        <ul class="points">
-          <!-- PLACEHOLDER: These three frames are starter language only. Replace them with the official studio offering. -->
-          <li>
-            <h3>Concept</h3>
-            <p>Shape the idea first: the story, the direction, and the reason the work should exist.</p>
-          </li>
-          <li>
-            <h3>Design</h3>
-            <p>Give that idea a form — visual, spatial, or editorial — with care for how it will be encountered.</p>
-          </li>
-          <li>
-            <h3>Production</h3>
-            <p>Carry the work through to a finished piece, ready to be shown, shared, or used.</p>
-          </li>
+        <div class="prose">
+          <p>CONSOLE is reached at <code>#console</code>, with the hotkey Alt+2. It is the default route of the AdonaiOS Sovereign Kernel. Its domain is the command kernel, agent orchestration, the artifact workbench, and workflow execution.</p>
+        </div>
+        <pre class="cli" tabindex="0">/forge validate [artifact]
+/forge preview [artifact]
+/forge export [artifact]
+/artifact [open|export|clear]
+/memory search [query]
+/memory checkpoint
+/daemon [architect|oracle|warden|forge|relay]</pre>
+      </section>
+
+      <section class="wrap section" aria-labelledby="forge-heading">
+        <div class="section-head">
+          <h2 id="forge-heading">FORGE</h2>
+          <span class="section-index">02 — System</span>
+        </div>
+        <div class="prose">
+          <p>FORGE is responsible for governed artifact creation, validation, diffing, preview, approval, export, and rollback. A transition into EXECUTE requires an explicit SENTINEL approval token.</p>
+        </div>
+        <ul class="lifecycle" aria-label="FORGE lifecycle">
+          <li><span>01</span>Draft</li>
+          <li><span>02</span>Validate</li>
+          <li><span>03</span>Review</li>
+          <li><span>04</span>Approve</li>
+          <li><span>05</span>Execute</li>
+          <li><span>06</span>Archive</li>
+        </ul>
+        <ul class="chips" aria-label="FORGE artifact categories">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>JSON</li>
+          <li>JSON Schema</li>
+          <li>Markdown</li>
+          <li>Mermaid</li>
+          <li>Config manifest</li>
+          <li>API spec</li>
+          <li>Deployment manifest</li>
         </ul>
       </section>
 
-      <section class="wrap contact" id="contact" aria-labelledby="contact-heading">
-        <!-- PLACEHOLDER: Add a real contact method here. Do not invent an email, phone, or address. -->
-        <h2 id="contact-heading">Contact</h2>
-        <p>A contact method will be added here. In the meantime, this space is reserved for how to reach ADOnAIOS Studio.</p>
+      <section class="wrap section" aria-labelledby="modes-heading">
+        <div class="section-head">
+          <h2 id="modes-heading">Building modes</h2>
+          <span class="section-index">03 — Modes</span>
+        </div>
+        <p class="note">Operating modes scope tool availability and reasoning behavior. They are not server-side RBAC permissions.</p>
+        <div class="modes" style="margin-top: 1rem;">
+          <article class="mode">
+            <span class="tag">ARCHITECT</span>
+            <h3>Structure without live mutation</h3>
+            <p class="meta">Preferred model · gemini-2.5-pro</p>
+            <p>ARCHITECT may use MEMORY_FABRIC, FORGE, PULSE, and CHRONICLE. It does not mutate live data.</p>
+          </article>
+          <article class="mode">
+            <span class="tag">FORGE</span>
+            <h3>Artifact work, still staged</h3>
+            <p class="meta">Preferred model · gemini-2.5-pro</p>
+            <p>The FORGE mode may use FORGE, MEMORY_FABRIC, and CHRONICLE. It does not mutate live data. Execution still stops at the SENTINEL gate.</p>
+          </article>
+        </div>
       </section>
     </main>
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div class="footer-brand">
-          <strong>ADOnAIOS</strong>
-          <span>Com · Studio · Services</span>
+          <strong>AdonaiOS</strong>
+          <span>Hub · Studio · Services</span>
         </div>
         <nav class="footer-nav" aria-label="Footer">
-          <a href="/" data-nav="com">Com</a>
+          <a href="/" data-nav="com">Hub</a>
           <a href="/studio/" data-nav="studio" aria-current="page">Studio</a>
           <a href="/services/" data-nav="services">Services</a>
         </nav>
-        <p class="footer-note">Contact details will be added here.</p>
+        <p class="footer-note">One Kernel · Three Nodes · Six Systems · One Governed Event Spine</p>
       </div>
     </footer>
     <script src="/assets/nav.js"></script>

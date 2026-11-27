@@ -1,12 +1,12 @@
-# ADOnAIOS sites
+# AdonaiOS sites
 
-Shared static site for the ADOnAIOS triad:
+Shared static site for the AdonaiOS v3 triad:
 
-- **adonaios.com** — the main hub
-- **adonaios.studio** — creative and production
-- **adonaios.services** — client services
+- **adonaios.com** — the hub: AdonaiOS v3.0 Sovereign Operating Environment (one kernel, three nodes, six systems, one governed event spine)
+- **adonaios.studio** — the building surface: CONSOLE and FORGE
+- **adonaios.services** — the integration surface: RELAY, Setmetra-1408, and governing systems
 
-All three share one design system (header, footer, stylesheet) and one repository. Starter copy is marked with `<!-- PLACEHOLDER: ... -->` comments and should be replaced with official language. There are no invented clients, prices, testimonials, or contact details.
+All three share one design system (header, footer, stylesheet) and one repository. Visual identity follows the AdonaiOS v3 design tokens (void obsidian, sovereign gold, Space Grotesk, JetBrains Mono, Cormorant Garamond wordmark). Copy is taken from the v3 source material. There are no invented clients, prices, testimonials, or contact details.
 
 ## Structure
 
