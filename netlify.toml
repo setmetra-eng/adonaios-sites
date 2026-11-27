@@ -1,0 +1,33 @@
+# One site, three pages. Preview uses paths (/ , /studio/ , /services/).
+# Host rewrites below are inert until the custom domains are attached
+# to this same Netlify site. They make each apex serve the right page
+# at the domain root without changing URLs in the browser.
+
+[build]
+  publish = "."
+
+# Keep shared assets at the site root on every host.
+[[redirects]]
+  from = "https://adonaios.studio/assets/*"
+  to = "/assets/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://adonaios.services/assets/*"
+  to = "/assets/:splat"
+  status = 200
+  force = true
+
+# Serve each sister site from its folder when its domain is attached.
+[[redirects]]
+  from = "https://adonaios.studio/*"
+  to = "/studio/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "https://adonaios.services/*"
+  to = "/services/:splat"
+  status = 200
+  force = true
